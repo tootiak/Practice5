@@ -113,30 +113,56 @@
 // }
 
 //part4(else-if)
+// try
+// {
+//     Console.WriteLine("as each month come with a number, ");
+//     Console.WriteLine("i want you to enter a number");
+//     Console.Write("then enter a number: ");
+//     var number = Convert.ToSByte(Console.ReadLine());
+//     if (number > 12)
+//         Console.WriteLine("!ERROR!");
+//     else if (number >= 10)
+//         Console.WriteLine("Winter");
+//     else if (number >= 7)
+//         Console.WriteLine("Fall");
+//     else if (number >= 4)
+//         Console.WriteLine("Summer");
+//     else if (number >= 1)
+//         Console.WriteLine("Spring");
+//     else
+//         Console.WriteLine("!ERROR!");
+// }
+// catch (FormatException)
+// {
+//     Console.WriteLine("that's not a number!");
+// }
+// finally
+// {
+//     Console.WriteLine("DONE!");
+// }
+
+//Practice2
+//part1(if)
 try
 {
-    Console.WriteLine("as each month come with a number, ");
-    Console.WriteLine("i want you to enter a number");
-    Console.Write("then enter a number: ");
+    Console.WriteLine("You'll be entering a number that represents a month!");
+    Console.WriteLine("And i'll tell you how many days that month has.");
+    Console.Write("Enter the number : ");
     var number = Convert.ToSByte(Console.ReadLine());
-    if (number > 12)
-        Console.WriteLine("!ERROR!");
-    else if (number >= 10)
-        Console.WriteLine("Winter");
-    else if (number >= 7)
-        Console.WriteLine("Fall");
-    else if (number >= 4)
-        Console.WriteLine("Summer");
-    else if (number >= 1)
-        Console.WriteLine("Spring");
-    else
-        Console.WriteLine("!ERROR!");
+    if (number >= 1 && number <= 6)
+        Console.WriteLine("31 days");
+    if (number >= 7 && number <= 11)
+        Console.WriteLine("30 days");
+    if (number == 12)
+        Console.WriteLine("29 days");
+    if (number <= 1 || number > 12)
+        Console.WriteLine("Error");
 }
 catch (FormatException)
 {
-    Console.WriteLine("that's not a number!");
+    Console.WriteLine("This is not a number!");
 }
 finally
 {
-    Console.WriteLine("DONE!");
+    Console.WriteLine("Done");
 }
