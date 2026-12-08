@@ -167,25 +167,52 @@
 // }
 
 //part2(if-else)
+// try
+// {
+//     Console.WriteLine("You'll be entering a number that represents a month!");
+//     Console.WriteLine("And i'll tell you how many days that month has.");
+//     Console.Write("Enter the number : ");
+//     var number = Convert.ToSByte(Console.ReadLine());
+//     if (number != 12)
+//         if (number <= 11)
+//             if (number < 7)
+//                 if (number < 1)
+//                     Console.WriteLine("Error");
+//                 else
+//                     Console.WriteLine("31 days");
+//             else
+//                 Console.WriteLine("30 days");
+//         else
+//             Console.WriteLine("Error");
+//     else
+//         Console.WriteLine("29 days");
+// }
+// catch (FormatException)
+// {
+//     Console.WriteLine("This is not a number!");
+// }
+// finally
+// {
+//     Console.WriteLine("Done");
+// }
+
+//part3(else-if)
 try
 {
     Console.WriteLine("You'll be entering a number that represents a month!");
     Console.WriteLine("And i'll tell you how many days that month has.");
     Console.Write("Enter the number : ");
     var number = Convert.ToSByte(Console.ReadLine());
-    if (number != 12)
-        if (number <= 11)
-            if (number < 7)
-                if (number < 1)
-                    Console.WriteLine("Error");
-                else
-                    Console.WriteLine("31 days");
-            else
-                Console.WriteLine("30 days");
-        else
-            Console.WriteLine("Error");
-    else
+    if (number < 1)
+        Console.WriteLine("Error");
+    else if (number <= 6)
+        Console.WriteLine("31 days");
+    else if (number <= 11)
+        Console.WriteLine("30 days");
+    else if (number == 12)
         Console.WriteLine("29 days");
+    else
+        Console.WriteLine("Error");
 }
 catch (FormatException)
 {
