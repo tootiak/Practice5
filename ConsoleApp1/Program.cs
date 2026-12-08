@@ -197,26 +197,115 @@
 // }
 
 //part3(else-if)
+// try
+// {
+//     Console.WriteLine("You'll be entering a number that represents a month!");
+//     Console.WriteLine("And i'll tell you how many days that month has.");
+//     Console.Write("Enter the number : ");
+//     var number = Convert.ToSByte(Console.ReadLine());
+//     if (number < 1)
+//         Console.WriteLine("Error");
+//     else if (number <= 6)
+//         Console.WriteLine("31 days");
+//     else if (number <= 11)
+//         Console.WriteLine("30 days");
+//     else if (number == 12)
+//         Console.WriteLine("29 days");
+//     else
+//         Console.WriteLine("Error");
+// }
+// catch (FormatException)
+// {
+//     Console.WriteLine("This is not a number!");
+// }
+// finally
+// {
+//     Console.WriteLine("Done");
+// }
+
+//Practice3
+//part1(if)
 try
 {
-    Console.WriteLine("You'll be entering a number that represents a month!");
-    Console.WriteLine("And i'll tell you how many days that month has.");
-    Console.Write("Enter the number : ");
-    var number = Convert.ToSByte(Console.ReadLine());
-    if (number < 1)
-        Console.WriteLine("Error");
-    else if (number <= 6)
-        Console.WriteLine("31 days");
-    else if (number <= 11)
-        Console.WriteLine("30 days");
-    else if (number == 12)
-        Console.WriteLine("29 days");
-    else
-        Console.WriteLine("Error");
-}
-catch (FormatException)
+Console.WriteLine("Today is 1/1 of solar year, it's wednesday.");
+Console.WriteLine("I want you to write the day and the month you want");
+Console.WriteLine("I'll give you what day of the week is!");
+Console.Write("Enter Day : ");
+var day = Convert.ToDouble(Console.ReadLine());
+Console.Write("Enter Month : ");
+var month = Convert.ToDouble(Console.ReadLine());
+if (month >= 1 && month <= 6)
 {
-    Console.WriteLine("This is not a number!");
+    var number1 = ((month - 1) * 31) + day;
+    var final = number1 - (7 * (Math.Floor(number1 / 7)));
+    if (final == 0)
+    {
+        Console.WriteLine("wednesday");
+    }
+    if (final == 1)
+    {
+        Console.WriteLine("thursday");
+    }
+    if (final == 2)
+    {
+        Console.WriteLine("friday");
+    }
+    if (final == 3)
+    {
+        Console.WriteLine("saturday");
+    }
+    if (final == 4)
+    {
+        Console.WriteLine("sunday");
+    }
+    if (final == 5)
+    {
+        Console.WriteLine("monday");
+    }
+    if (final == 6)
+    {
+        Console.WriteLine("tuesday");
+    }
+}
+if (month >= 7 && month <= 12)
+{
+    var number1 = (6 * 31) + day + ((month - 7) * 30);
+    var final = number1 - (7 * (Math.Floor(number1 / 7)));
+    if (final == 0)
+    {
+        Console.WriteLine("wednesday");
+    }
+    if (final == 1)
+    {
+        Console.WriteLine("thursday");
+    }
+    if (final == 2)
+    {
+        Console.WriteLine("friday");
+    }
+    if (final == 3)
+    {
+        Console.WriteLine("saturday");
+    }
+    if (final == 4)
+    {
+        Console.WriteLine("sunday");
+    }
+    if (final == 5)
+    {
+        Console.WriteLine("monday");
+    }
+    if (final == 6)
+    {
+        Console.WriteLine("tuesday");
+    }
+}
+if (month < 1 || month > 12)
+    Console.WriteLine("error");
+}
+catch
+{
+    Console.WriteLine("NUMBER");
 }
 finally
 {
