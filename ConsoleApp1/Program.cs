@@ -81,12 +81,11 @@
 //part3(if-else)
 // try
 // {
-// Console.WriteLine("as each month come with a number, ");
-// Console.WriteLine("i want you to enter a number");
-// Console.Write("then enter a number: ");
-// var number = Convert.ToSByte(Console.ReadLine());
+//     Console.WriteLine("as each month come with a number, ");
+//     Console.WriteLine("i want you to enter a number");
+//     Console.Write("then enter a number: ");
+//     var number = Convert.ToSByte(Console.ReadLine());
 //     if (number >= 1)
-
 //         if (number >= 4)
 //             if (number >= 7)
 //                 if (number >= 10)
@@ -143,20 +142,50 @@
 
 //Practice2
 //part1(if)
+// try
+// {
+//     Console.WriteLine("You'll be entering a number that represents a month!");
+//     Console.WriteLine("And i'll tell you how many days that month has.");
+//     Console.Write("Enter the number : ");
+//     var number = Convert.ToSByte(Console.ReadLine());
+//     if (number >= 1 && number <= 6)
+//         Console.WriteLine("31 days");
+//     if (number >= 7 && number <= 11)
+//         Console.WriteLine("30 days");
+//     if (number == 12)
+//         Console.WriteLine("29 days");
+//     if (number <= 1 || number > 12)
+//         Console.WriteLine("Error");
+// }
+// catch (FormatException)
+// {
+//     Console.WriteLine("This is not a number!");
+// }
+// finally
+// {
+//     Console.WriteLine("Done");
+// }
+
+//part2(if-else)
 try
 {
     Console.WriteLine("You'll be entering a number that represents a month!");
     Console.WriteLine("And i'll tell you how many days that month has.");
     Console.Write("Enter the number : ");
     var number = Convert.ToSByte(Console.ReadLine());
-    if (number >= 1 && number <= 6)
-        Console.WriteLine("31 days");
-    if (number >= 7 && number <= 11)
-        Console.WriteLine("30 days");
-    if (number == 12)
+    if (number != 12)
+        if (number <= 11)
+            if (number < 7)
+                if (number < 1)
+                    Console.WriteLine("Error");
+                else
+                    Console.WriteLine("31 days");
+            else
+                Console.WriteLine("30 days");
+        else
+            Console.WriteLine("Error");
+    else
         Console.WriteLine("29 days");
-    if (number <= 1 || number > 12)
-        Console.WriteLine("Error");
 }
 catch (FormatException)
 {
